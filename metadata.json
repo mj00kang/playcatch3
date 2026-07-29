@@ -1,0 +1,8 @@
+{
+  "name": "COLLECTRA",
+  "description": "Premium C2C auction platform for rare items, collectibles, and limited editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
